@@ -13,8 +13,8 @@
   ],
   "type": "module",
   "scripts": {
-    "dev": "node init && unbuild --stub",
-    "build": "node init && unbuild",
+    "dev": "unbuild --stub",
+    "build": "unbuild",
     "typecheck": "tsc --noEmit",
     "setup": "npm run build && npx husky init && echo \"npm run lint:staged\" > .husky/pre-commit",
     "lint:fix": "eslint --fix .",
